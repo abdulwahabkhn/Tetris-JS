@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Tetris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="game-container">
+
+    <div class="game-board">
+
+        <canvas
+            id="gameCanvas"
+            width="300"
+            height="600"
+        ></canvas>
+
+    </div>
+
+    <div class="sidebar">
+
+        <div class="panel">
+            <h3>Score</h3>
+            <p id="score">0</p>
+        </div>
+
+        <div class="panel">
+            <h3>Level</h3>
+            <p id="level">1</p>
+        </div>
+
+        <div class="panel">
+            <h3>Status</h3>
+            <p id="status">Ready</p>
+        </div>
+
+        <div class="panel">
+            <h3>Next Piece</h3>
+
+            <canvas
+                id="nextPieceCanvas"
+                width="120"
+                height="120"
+            ></canvas>
+        </div>
+
+        <button id="startBtn">
+            Start Game
+        </button>
+
+    </div>
+
+</div>
+
+
+ 
+
+</body>
+<script src="main.js"></script>
+</html>
